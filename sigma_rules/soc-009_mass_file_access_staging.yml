@@ -1,0 +1,20 @@
+title: Mass file access (staging)
+id: SOC-009
+status: experimental
+description: Touching thousands of files signals data staging for exfiltration.
+references:
+- https://attack.mitre.org/techniques/T1005/
+author: mini-soc
+tags:
+- attack.t1005
+- attack.collection
+logsource:
+  product: mini-soc
+  service: any
+detection:
+  selection:
+    action: file_access
+  condition: 'selection | field_threshold  # requires correlation/aggregation backend'
+falsepositives:
+- Backup jobs and indexing services; allowlist their service accounts.
+level: critical

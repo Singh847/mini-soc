@@ -1,0 +1,20 @@
+title: C2 beaconing detected
+id: SOC-008
+status: experimental
+description: Evenly-spaced callbacks are machine-driven, unlike human browsing.
+references:
+- https://attack.mitre.org/techniques/T1071/
+author: mini-soc
+tags:
+- attack.t1071
+- attack.command_and_control
+logsource:
+  product: mini-soc
+  service: any
+detection:
+  selection:
+    action: http_request
+  condition: 'selection | regular_interval  # requires correlation/aggregation backend'
+falsepositives:
+- Software update checks; NTP; legitimate polling APIs. Tune destinations.
+level: high

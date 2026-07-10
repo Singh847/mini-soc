@@ -1,0 +1,20 @@
+title: Scheduled task created
+id: SOC-005
+status: experimental
+description: Scheduled tasks are a classic persistence + re-execution mechanism.
+references:
+- https://attack.mitre.org/techniques/T1053/
+author: mini-soc
+tags:
+- attack.t1053
+- attack.persistence
+logsource:
+  product: mini-soc
+  service: any
+detection:
+  selection:
+    action: scheduled_task_create
+  condition: selection
+falsepositives:
+- Admin maintenance jobs; baseline expected tasks per host.
+level: high

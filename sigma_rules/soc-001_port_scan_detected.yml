@@ -1,0 +1,21 @@
+title: Port scan detected
+id: SOC-001
+status: experimental
+description: One source probing many host:port pairs indicates active scanning.
+references:
+- https://attack.mitre.org/techniques/T1046/
+author: mini-soc
+tags:
+- attack.t1046
+- attack.reconnaissance
+logsource:
+  product: mini-soc
+  service: any
+detection:
+  selection:
+    action: port_probe
+    outcome: deny
+  condition: 'selection | distinct_count  # requires correlation/aggregation backend'
+falsepositives:
+- Vulnerability scanners and asset-discovery tools; allowlist their IPs.
+level: medium

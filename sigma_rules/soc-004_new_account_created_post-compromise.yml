@@ -1,0 +1,20 @@
+title: New account created post-compromise
+id: SOC-004
+status: experimental
+description: Attackers create accounts to survive password resets and reboots.
+references:
+- https://attack.mitre.org/techniques/T1136/
+author: mini-soc
+tags:
+- attack.t1136
+- attack.persistence
+logsource:
+  product: mini-soc
+  service: any
+detection:
+  selection:
+    action: account_create
+  condition: selection
+falsepositives:
+- Legitimate onboarding/IT provisioning; correlate with change tickets.
+level: high

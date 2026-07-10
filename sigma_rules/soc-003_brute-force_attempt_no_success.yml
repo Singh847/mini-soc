@@ -1,0 +1,22 @@
+title: Brute-force attempt (no success)
+id: SOC-003
+status: experimental
+description: Sustained failed logins indicate a guessing attack, even if unsuccessful.
+references:
+- https://attack.mitre.org/techniques/T1110/
+author: mini-soc
+tags:
+- attack.t1110
+- attack.credential_access
+logsource:
+  product: mini-soc
+  service: ssh
+detection:
+  selection:
+    source: ssh
+    action: login
+    outcome: failure
+  condition: 'selection | count  # requires correlation/aggregation backend'
+falsepositives:
+- Same as SOC-002; lower severity because no confirmed compromise.
+level: medium

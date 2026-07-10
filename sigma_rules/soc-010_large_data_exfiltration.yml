@@ -1,0 +1,20 @@
+title: Large data exfiltration
+id: SOC-010
+status: experimental
+description: A large outbound transfer to an external host is likely data theft.
+references:
+- https://attack.mitre.org/techniques/T1041/
+author: mini-soc
+tags:
+- attack.t1041
+- attack.exfiltration
+logsource:
+  product: mini-soc
+  service: any
+detection:
+  selection:
+    action: http_request
+  condition: 'selection | field_threshold  # requires correlation/aggregation backend'
+falsepositives:
+- Legitimate uploads (backups, media); baseline normal egress volumes.
+level: critical

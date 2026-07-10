@@ -42,6 +42,28 @@ generate_logs.py  ->  detect.py   ->  correlate.py   ->  build_dashboard.py
  (baseline+attack)   (MITRE-mapped)   IR playbook         dashboard
 ```
 
+## Testing
+
+A `pytest` suite validates every detection rule fires -- and that benign
+noise does NOT (false-positive guards).
+```bash
+pip install pytest
+python -m pytest -v          # 12 tests: 7 rules + FP guards + end-to-end
+```
+
+## Ingesting REAL logs (not just the simulator)
+
+`ingest.py` parses genuine log formats into the normalized schema, so the same
+detection engine hunts real telemetry:
+- Linux `/var/log/auth.log` (SSH successes/failures)
+- Sysmon-style JSON lines (process create, network connect, account create)
+
+```bash
+python ingest.py samples/auth.log samples/sysmon.jsonl
+python detect.py            # hunts the normalized real logs
+```
+Point it at your own `auth.log` to hunt real SSH activity.
+
 ## Components & why each exists
 | File | Role | Cyber concept it demonstrates |
 |------|------|-------------------------------|
@@ -50,6 +72,8 @@ generate_logs.py  ->  detect.py   ->  correlate.py   ->  build_dashboard.py
 | `correlate.py` | Incident builder | Alert correlation, kill-chain reconstruction, IR lifecycle |
 | `build_dashboard.py` | Analyst UI | SOC single-pane-of-glass, triage view |
 | `run_soc.sh` | Orchestration + hardening | Automation (SOAR-style), integrity hashing, least privilege |
+| `ingest.py` | Real-format log parser | Log normalization from auth.log & Sysmon |
+| `test_detections.py` | Pytest suite | Detection validation, false-positive guards |
 
 ## Defensive controls on the pipeline itself
 - **Integrity baseline** (`integrity.sha256`) — SHA-256 of every artifact; run

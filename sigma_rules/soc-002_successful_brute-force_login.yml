@@ -1,0 +1,22 @@
+title: Successful brute-force login
+id: SOC-002
+status: experimental
+description: Many failures then a success = credentials guessed successfully.
+references:
+- https://attack.mitre.org/techniques/T1110/
+author: mini-soc
+tags:
+- attack.t1110
+- attack.initial_access
+logsource:
+  product: mini-soc
+  service: ssh
+detection:
+  selection:
+    source: ssh
+    action: login
+  condition: 'selection | threshold_then_success  # requires correlation/aggregation
+    backend'
+falsepositives:
+- Expired saved passwords auto-retrying; service accounts with stale creds.
+level: critical

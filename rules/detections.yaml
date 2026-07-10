@@ -1,0 +1,106 @@
+# rules/detections.yaml
+# Detection-as-code: rules live as DATA, not buried in engine logic.
+# This is how real SOCs operate (Sigma, Splunk savedsearches, Elastic rules) --
+# an analyst adds a detection by editing YAML, never touching Python.
+#
+# Each rule declares:
+#   logic:     how the events are matched (count/threshold/sequence/regularity)
+#   mitre:     ATT&CK technique ID + name
+#   kill_chain: stage in the Cyber Kill Chain
+#   severity:  CRITICAL | HIGH | MEDIUM | LOW
+#   rationale: WHY this pattern is malicious (analyst context)
+#   fp_notes:  known false-positive sources (tuning guidance)
+
+- id: SOC-001
+  name: Port scan detected
+  logic: {type: distinct_count, where: {action: port_probe, outcome: deny},
+          group_by: src_ip, count_distinct: [host, dest_port], threshold: 10}
+  mitre: "T1046 Network Service Discovery"
+  kill_chain: Reconnaissance
+  severity: MEDIUM
+  rationale: One source probing many host:port pairs indicates active scanning.
+  fp_notes: Vulnerability scanners and asset-discovery tools; allowlist their IPs.
+
+- id: SOC-002
+  name: Successful brute-force login
+  logic: {type: threshold_then_success, where: {source: ssh, action: login},
+          group_by: [src_ip, host], fail_threshold: 10}
+  mitre: "T1110 Brute Force"
+  kill_chain: Initial Access
+  severity: CRITICAL
+  rationale: Many failures then a success = credentials guessed successfully.
+  fp_notes: Expired saved passwords auto-retrying; service accounts with stale creds.
+
+- id: SOC-003
+  name: Brute-force attempt (no success)
+  logic: {type: count, where: {source: ssh, action: login, outcome: failure},
+          group_by: [src_ip, host], threshold: 10, suppress_if_success: true}
+  mitre: "T1110 Brute Force"
+  kill_chain: Credential Access
+  severity: MEDIUM
+  rationale: Sustained failed logins indicate a guessing attack, even if unsuccessful.
+  fp_notes: Same as SOC-002; lower severity because no confirmed compromise.
+
+- id: SOC-004
+  name: New account created post-compromise
+  logic: {type: match, where: {action: account_create}}
+  mitre: "T1136 Create Account"
+  kill_chain: Persistence
+  severity: HIGH
+  rationale: Attackers create accounts to survive password resets and reboots.
+  fp_notes: Legitimate onboarding/IT provisioning; correlate with change tickets.
+
+- id: SOC-005
+  name: Scheduled task created
+  logic: {type: match, where: {action: scheduled_task_create}}
+  mitre: "T1053 Scheduled Task"
+  kill_chain: Persistence
+  severity: HIGH
+  rationale: Scheduled tasks are a classic persistence + re-execution mechanism.
+  fp_notes: Admin maintenance jobs; baseline expected tasks per host.
+
+- id: SOC-006
+  name: Privilege escalation to root
+  logic: {type: match, where: {action: privilege_escalation}}
+  mitre: "T1068 Privilege Escalation"
+  kill_chain: Privilege Escalation
+  severity: HIGH
+  rationale: A low-priv account gaining root is a key step toward full control.
+  fp_notes: Legitimate sudo by admins; scope to unexpected users/hosts.
+
+- id: SOC-007
+  name: Lateral movement from web01
+  logic: {type: match, where: {action: internal_connection, host: web01}}
+  mitre: "T1021 Remote Services"
+  kill_chain: Lateral Movement
+  severity: HIGH
+  rationale: A public web server should not initiate connections to db/file hosts.
+  fp_notes: Legitimate app tiers; this rule assumes web01 is not an app server.
+
+- id: SOC-008
+  name: C2 beaconing detected
+  logic: {type: regular_interval, where: {action: http_request},
+          dest_suffix: ".ru", group_by: [host, dest], min_events: 5, jitter_seconds: 5}
+  mitre: "T1071 Application Layer Protocol"
+  kill_chain: Command & Control
+  severity: HIGH
+  rationale: Evenly-spaced callbacks are machine-driven, unlike human browsing.
+  fp_notes: Software update checks; NTP; legitimate polling APIs. Tune destinations.
+
+- id: SOC-009
+  name: Mass file access (staging)
+  logic: {type: field_threshold, where: {action: file_access}, field: files_touched, threshold: 1000}
+  mitre: "T1005 Data from Local System"
+  kill_chain: Collection
+  severity: CRITICAL
+  rationale: Touching thousands of files signals data staging for exfiltration.
+  fp_notes: Backup jobs and indexing services; allowlist their service accounts.
+
+- id: SOC-010
+  name: Large data exfiltration
+  logic: {type: field_threshold, where: {action: http_request}, field: bytes, threshold: 10000000}
+  mitre: "T1041 Exfiltration Over C2 Channel"
+  kill_chain: Exfiltration
+  severity: CRITICAL
+  rationale: A large outbound transfer to an external host is likely data theft.
+  fp_notes: Legitimate uploads (backups, media); baseline normal egress volumes.

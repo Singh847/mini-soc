@@ -13,7 +13,7 @@
       "stage": "Reconnaissance",
       "action": "Port scan detected",
       "mitre": "T1046 Network Service Discovery",
-      "evidence": "25 unique host:port probes denied"
+      "evidence": "25 unique probes from 203.0.113.45"
     },
     {
       "stage": "Initial Access",
@@ -25,43 +25,43 @@
       "stage": "Persistence",
       "action": "New account created post-compromise",
       "mitre": "T1136 Create Account",
-      "evidence": "new_user=svc_backup on web01"
+      "evidence": "New account created post-compromise on web01 (svc_backup)"
     },
     {
       "stage": "Persistence",
       "action": "Scheduled task created",
       "mitre": "T1053 Scheduled Task",
-      "evidence": "task=sys_update on web01"
+      "evidence": "Scheduled task created on web01 (sys_update)"
     },
     {
       "stage": "Privilege Escalation",
       "action": "Privilege escalation to root",
       "mitre": "T1068 Privilege Escalation",
-      "evidence": "admin -> root on web01"
+      "evidence": "Privilege escalation to root on web01 (root)"
     },
     {
       "stage": "Lateral Movement",
       "action": "Lateral movement from web01",
       "mitre": "T1021 Remote Services",
-      "evidence": "web01 -> db01 (unusual east-west)"
+      "evidence": "Lateral movement from web01 on web01 (db01)"
     },
     {
       "stage": "Lateral Movement",
       "action": "Lateral movement from web01",
       "mitre": "T1021 Remote Services",
-      "evidence": "web01 -> fileserver (unusual east-west)"
+      "evidence": "Lateral movement from web01 on web01 (fileserver)"
     },
     {
       "stage": "Collection",
       "action": "Mass file access (staging)",
       "mitre": "T1005 Data from Local System",
-      "evidence": "4200 files touched on fileserver"
+      "evidence": "4200 files_touched on fileserver"
     },
     {
       "stage": "Exfiltration",
       "action": "Large data exfiltration",
-      "mitre": "T1041 Exfiltration Over C2",
-      "evidence": "90 MB to cdn-analytics.ru"
+      "mitre": "T1041 Exfiltration Over C2 Channel",
+      "evidence": "90000000 bytes on web01"
     }
   ],
   "recommended_response": [

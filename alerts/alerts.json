@@ -1,5 +1,6 @@
 [
   {
+    "rule_id": "SOC-002",
     "severity": "CRITICAL",
     "title": "Successful brute-force login",
     "mitre": "T1110 Brute Force",
@@ -8,67 +9,84 @@
     "evidence": "25 failures then SUCCESS on web01 (user=admin)"
   },
   {
+    "rule_id": "SOC-009",
     "severity": "CRITICAL",
     "title": "Mass file access (staging)",
     "mitre": "T1005 Data from Local System",
     "kill_chain": "Collection",
     "entity": "10.0.0.51",
-    "evidence": "4200 files touched on fileserver"
+    "evidence": "4200 files_touched on fileserver"
   },
   {
+    "rule_id": "SOC-010",
     "severity": "CRITICAL",
     "title": "Large data exfiltration",
-    "mitre": "T1041 Exfiltration Over C2",
+    "mitre": "T1041 Exfiltration Over C2 Channel",
     "kill_chain": "Exfiltration",
     "entity": "10.0.0.51",
-    "evidence": "90 MB to cdn-analytics.ru"
+    "evidence": "90000000 bytes on web01"
   },
   {
+    "rule_id": "SOC-004",
     "severity": "HIGH",
     "title": "New account created post-compromise",
     "mitre": "T1136 Create Account",
     "kill_chain": "Persistence",
     "entity": "203.0.113.45",
-    "evidence": "new_user=svc_backup on web01"
+    "evidence": "New account created post-compromise on web01 (svc_backup)"
   },
   {
+    "rule_id": "SOC-005",
     "severity": "HIGH",
     "title": "Scheduled task created",
     "mitre": "T1053 Scheduled Task",
     "kill_chain": "Persistence",
     "entity": "203.0.113.45",
-    "evidence": "task=sys_update on web01"
+    "evidence": "Scheduled task created on web01 (sys_update)"
   },
   {
+    "rule_id": "SOC-006",
     "severity": "HIGH",
     "title": "Privilege escalation to root",
     "mitre": "T1068 Privilege Escalation",
     "kill_chain": "Privilege Escalation",
     "entity": "203.0.113.45",
-    "evidence": "admin -> root on web01"
+    "evidence": "Privilege escalation to root on web01 (root)"
   },
   {
+    "rule_id": "SOC-007",
     "severity": "HIGH",
     "title": "Lateral movement from web01",
     "mitre": "T1021 Remote Services",
     "kill_chain": "Lateral Movement",
     "entity": "10.0.0.51",
-    "evidence": "web01 -> db01 (unusual east-west)"
+    "evidence": "Lateral movement from web01 on web01 (db01)"
   },
   {
+    "rule_id": "SOC-007",
     "severity": "HIGH",
     "title": "Lateral movement from web01",
     "mitre": "T1021 Remote Services",
     "kill_chain": "Lateral Movement",
     "entity": "10.0.0.51",
-    "evidence": "web01 -> fileserver (unusual east-west)"
+    "evidence": "Lateral movement from web01 on web01 (fileserver)"
   },
   {
+    "rule_id": "SOC-008",
+    "severity": "HIGH",
+    "title": "C2 beaconing detected",
+    "mitre": "T1071 Application Layer Protocol",
+    "kill_chain": "Command & Control",
+    "entity": "-",
+    "evidence": "13 beacons to cdn-analytics.ru every ~60s"
+  },
+  {
+    "rule_id": "SOC-001",
     "severity": "MEDIUM",
     "title": "Port scan detected",
     "mitre": "T1046 Network Service Discovery",
     "kill_chain": "Reconnaissance",
     "entity": "203.0.113.45",
-    "evidence": "25 unique host:port probes denied"
+    "evidence": "25 unique probes from 203.0.113.45"
   }
 ]

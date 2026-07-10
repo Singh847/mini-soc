@@ -9,6 +9,10 @@ import json
 
 alerts = json.load(open("alerts/alerts.json"))
 incident = json.load(open("alerts/incident.json"))
+try:
+    scorecard = json.load(open("eval/scorecard.json"))
+except FileNotFoundError:
+    scorecard = None
 
 SEV_COLOR = {"CRITICAL": "#d13438", "HIGH": "#e07a54", "MEDIUM": "#c9a227", "LOW": "#4a9"}
 counts = {s: sum(1 for a in alerts if a["severity"] == s) for s in ["CRITICAL","HIGH","MEDIUM","LOW"]}
@@ -38,6 +42,28 @@ timeline = "".join(f"""
 
 response = "".join(f"<li>{r}</li>" for r in incident["recommended_response"])
 
+# --- detection-quality metrics panel (the senior touch) ------------------
+if scorecard:
+    def metric(label, val, good=True):
+        color = "#3fb950" if good else "#e07a54"
+        return (f'<div class="metric"><div class="mval" style="color:{color}">{val}</div>'
+                f'<div class="mlbl">{label}</div></div>')
+    missed = scorecard["techniques_missed"]
+    metrics_panel = f"""
+ <div class="panel"><h2>Detection quality (measured vs. ground truth)</h2>
+  <div class="metrics">
+    {metric("Recall", f"{scorecard['recall']*100:.0f}%", scorecard['recall']>=0.9)}
+    {metric("Precision", f"{scorecard['precision']*100:.0f}%", scorecard['precision']>=0.9)}
+    {metric("ATT&CK coverage", f"{scorecard['techniques_detected']}/{scorecard['techniques_expected']}")}
+    {metric("False positives", scorecard['false_positives'], scorecard['false_positives']==0)}
+    {metric("FP rate", f"{scorecard['false_positive_rate']*100:.2f}%", scorecard['false_positive_rate']<0.01)}
+  </div>
+  <div class="ev" style="margin-top:8px">Evaluated over {scorecard['benign_events_evaluated']} benign baseline events.
+  {"Missed: " + ", ".join(missed) if missed else "Full kill-chain coverage - no techniques missed."}</div>
+ </div>"""
+else:
+    metrics_panel = ""
+
 html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Mini-SOC Dashboard</title>
 <style>
  body{{font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#0e1621;color:#e6edf3;margin:0;padding:24px}}
@@ -56,6 +82,9 @@ html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Mini-SOC Dash
  .tl-item{{display:flex;gap:12px;margin-bottom:14px}}
  .tl-dot{{width:12px;height:12px;border-radius:50%;background:#e07a54;margin-top:4px;flex:none;box-shadow:0 0 0 3px #2a1a12}}
  .tl-body{{font-size:13px}} .tl-mitre{{margin-left:8px}}
+ .metrics{{display:flex;gap:24px;flex-wrap:wrap}}
+ .metric{{text-align:center}} .mval{{font-size:26px;font-weight:700}}
+ .mlbl{{font-size:11px;color:#8b98a5;letter-spacing:0.5px;margin-top:2px}}
  ol{{margin:0;padding-left:20px}} ol li{{margin-bottom:8px;font-size:13px;line-height:1.5}}
  .crit{{color:#d13438;font-weight:700}}
 </style></head><body>
@@ -66,6 +95,8 @@ html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>Mini-SOC Dash
    adversary: <span class="mono">{', '.join(incident['adversary_indicators'])}</span></div>
 
  <div class="stats">{cards}</div>
+
+ {metrics_panel}
 
  <div class="panel"><h2>Correlated attack timeline</h2>{timeline}</div>
 

@@ -1,0 +1,21 @@
+title: Lateral movement from web01
+id: SOC-007
+status: experimental
+description: A public web server should not initiate connections to db/file hosts.
+references:
+- https://attack.mitre.org/techniques/T1021/
+author: mini-soc
+tags:
+- attack.t1021
+- attack.lateral_movement
+logsource:
+  product: mini-soc
+  service: any
+detection:
+  selection:
+    action: internal_connection
+    host: web01
+  condition: selection
+falsepositives:
+- Legitimate app tiers; this rule assumes web01 is not an app server.
+level: high

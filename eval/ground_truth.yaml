@@ -1,0 +1,27 @@
+# eval/ground_truth.yaml
+# The KNOWN-TRUE attack facts, independent of any detection rule.
+# The evaluation harness compares engine output against this to compute
+# precision, recall, and false-positive rate. This is how you PROVE a
+# detection stack works instead of merely asserting it.
+#
+# Each expected technique must be caught for full recall.
+expected_techniques:
+  - T1046   # Reconnaissance   - port scan
+  - T1110   # Initial Access   - brute force success
+  - T1136   # Persistence      - account create
+  - T1053   # Persistence      - scheduled task
+  - T1068   # Priv Esc         - escalation to root
+  - T1021   # Lateral Movement - internal connection
+  - T1071   # C2               - beaconing
+  - T1005   # Collection       - mass file access
+  - T1041   # Exfiltration     - large transfer
+
+adversary_indicators:
+  - 203.0.113.45
+  - 10.0.0.51
+
+# Benign patterns that MUST NOT generate alerts (false-positive guards).
+benign_must_not_alert:
+  - "scattered failed logins from internal users"
+  - "normal single-host file access under 1000 files"
+  - "routine proxy browsing to known-good domains"

@@ -1,0 +1,20 @@
+title: Privilege escalation to root
+id: SOC-006
+status: experimental
+description: A low-priv account gaining root is a key step toward full control.
+references:
+- https://attack.mitre.org/techniques/T1068/
+author: mini-soc
+tags:
+- attack.t1068
+- attack.privilege_escalation
+logsource:
+  product: mini-soc
+  service: any
+detection:
+  selection:
+    action: privilege_escalation
+  condition: selection
+falsepositives:
+- Legitimate sudo by admins; scope to unexpected users/hosts.
+level: high
