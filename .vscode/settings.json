@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "python",
+  "python.terminal.activateEnvironment": true,
+  "files.eol": "\r\n",
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "terminal.integrated.cwd": "${workspaceFolder}"
+}

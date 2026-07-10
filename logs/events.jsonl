@@ -1,0 +1,475 @@
+{"timestamp": "2025-02-12T08:01:28", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.56", "user": "carol", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T08:02:30", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.60", "user": "dave"}
+{"timestamp": "2025-02-12T08:03:29", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.33", "user": "dave"}
+{"timestamp": "2025-02-12T08:04:35", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "failure", "src_ip": "10.0.0.47", "user": "alice"}
+{"timestamp": "2025-02-12T08:05:46", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.52", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T08:06:57", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.39", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T08:07:32", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.35", "user": "dave", "files_touched": 6}
+{"timestamp": "2025-02-12T08:08:50", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "failure", "src_ip": "10.0.0.36", "user": "erin"}
+{"timestamp": "2025-02-12T08:10:20", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "alice"}
+{"timestamp": "2025-02-12T08:10:45", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.46", "user": "alice", "files_touched": 1}
+{"timestamp": "2025-02-12T08:11:07", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.32", "user": "bob"}
+{"timestamp": "2025-02-12T08:11:52", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.56", "user": "dave"}
+{"timestamp": "2025-02-12T08:12:54", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.56", "user": "dave"}
+{"timestamp": "2025-02-12T08:14:24", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.55", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T08:15:11", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.31", "user": "erin"}
+{"timestamp": "2025-02-12T08:16:38", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.23", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T08:17:56", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.53", "user": "alice"}
+{"timestamp": "2025-02-12T08:19:01", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.56", "user": "erin", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T08:19:29", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.23", "user": "bob", "files_touched": 6}
+{"timestamp": "2025-02-12T08:19:59", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.48", "user": "bob", "files_touched": 5}
+{"timestamp": "2025-02-12T08:20:25", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.29", "user": "erin"}
+{"timestamp": "2025-02-12T08:20:50", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.38", "user": "dave", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T08:21:17", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "dave"}
+{"timestamp": "2025-02-12T08:22:03", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.58", "user": "carol"}
+{"timestamp": "2025-02-12T08:22:50", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "bob"}
+{"timestamp": "2025-02-12T08:24:04", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.36", "user": "erin"}
+{"timestamp": "2025-02-12T08:25:06", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.59", "user": "dave"}
+{"timestamp": "2025-02-12T08:26:19", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.50", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T08:27:20", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "alice"}
+{"timestamp": "2025-02-12T08:28:04", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.39", "user": "dave"}
+{"timestamp": "2025-02-12T08:29:33", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.45", "user": "carol"}
+{"timestamp": "2025-02-12T08:30:21", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.48", "user": "carol", "dest": "github.com"}
+{"timestamp": "2025-02-12T08:31:29", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.59", "user": "bob"}
+{"timestamp": "2025-02-12T08:32:19", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.25", "user": "dave"}
+{"timestamp": "2025-02-12T08:32:39", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.25", "user": "carol"}
+{"timestamp": "2025-02-12T08:33:34", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.53", "user": "dave"}
+{"timestamp": "2025-02-12T08:34:43", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.22", "user": "bob"}
+{"timestamp": "2025-02-12T08:36:07", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.44", "user": "erin"}
+{"timestamp": "2025-02-12T08:37:23", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.35", "user": "alice"}
+{"timestamp": "2025-02-12T08:38:45", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "bob"}
+{"timestamp": "2025-02-12T08:39:40", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.26", "user": "erin", "dest": "github.com"}
+{"timestamp": "2025-02-12T08:40:19", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.57", "user": "erin", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T08:41:42", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "carol"}
+{"timestamp": "2025-02-12T08:43:01", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.59", "user": "alice"}
+{"timestamp": "2025-02-12T08:44:19", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "failure", "src_ip": "10.0.0.31", "user": "alice"}
+{"timestamp": "2025-02-12T08:44:59", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.34", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T08:46:15", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.45", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T08:46:38", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.42", "user": "dave"}
+{"timestamp": "2025-02-12T08:47:11", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.25", "user": "bob", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T08:47:55", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.32", "user": "bob"}
+{"timestamp": "2025-02-12T08:48:35", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.45", "user": "erin", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T08:49:02", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.34", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T08:50:04", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.49", "user": "erin"}
+{"timestamp": "2025-02-12T08:50:48", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.24", "user": "alice"}
+{"timestamp": "2025-02-12T08:51:25", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.37", "user": "carol", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T08:51:45", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.23", "user": "bob"}
+{"timestamp": "2025-02-12T08:52:19", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.37", "user": "dave"}
+{"timestamp": "2025-02-12T08:53:15", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.20", "user": "bob"}
+{"timestamp": "2025-02-12T08:54:28", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.51", "user": "carol"}
+{"timestamp": "2025-02-12T08:55:29", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.58", "user": "alice"}
+{"timestamp": "2025-02-12T08:55:55", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.47", "user": "carol", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T08:57:15", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.20", "user": "bob"}
+{"timestamp": "2025-02-12T08:57:58", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.24", "user": "bob"}
+{"timestamp": "2025-02-12T08:58:29", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "erin"}
+{"timestamp": "2025-02-12T08:59:09", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.34", "user": "dave"}
+{"timestamp": "2025-02-12T08:59:39", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.52", "user": "bob"}
+{"timestamp": "2025-02-12T09:00:01", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.53", "user": "dave"}
+{"timestamp": "2025-02-12T09:01:00", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "alice"}
+{"timestamp": "2025-02-12T09:01:26", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.43", "user": "dave"}
+{"timestamp": "2025-02-12T09:02:27", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.43", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T09:03:14", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.54", "user": "alice"}
+{"timestamp": "2025-02-12T09:03:41", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.53", "user": "dave"}
+{"timestamp": "2025-02-12T09:04:05", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.20", "user": "dave", "files_touched": 1}
+{"timestamp": "2025-02-12T09:05:20", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.25", "user": "dave", "files_touched": 8}
+{"timestamp": "2025-02-12T09:06:45", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.25", "user": "bob"}
+{"timestamp": "2025-02-12T09:07:51", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.22", "user": "carol"}
+{"timestamp": "2025-02-12T09:08:24", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.59", "user": "bob"}
+{"timestamp": "2025-02-12T09:09:01", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.36", "user": "bob"}
+{"timestamp": "2025-02-12T09:10:04", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.43", "user": "alice", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T09:11:24", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.54", "user": "carol"}
+{"timestamp": "2025-02-12T09:12:19", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.36", "user": "dave"}
+{"timestamp": "2025-02-12T09:12:52", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.29", "user": "bob", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T09:13:31", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.20", "user": "alice"}
+{"timestamp": "2025-02-12T09:14:36", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.39", "user": "alice"}
+{"timestamp": "2025-02-12T09:15:04", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.47", "user": "erin", "dest": "github.com"}
+{"timestamp": "2025-02-12T09:16:12", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.25", "user": "dave"}
+{"timestamp": "2025-02-12T09:16:55", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.33", "user": "carol", "files_touched": 1}
+{"timestamp": "2025-02-12T09:17:46", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.38", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T09:18:47", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.22", "user": "carol"}
+{"timestamp": "2025-02-12T09:19:48", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.25", "user": "carol", "dest": "github.com"}
+{"timestamp": "2025-02-12T09:20:42", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.37", "user": "erin"}
+{"timestamp": "2025-02-12T09:21:43", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "alice"}
+{"timestamp": "2025-02-12T09:23:06", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.41", "user": "erin"}
+{"timestamp": "2025-02-12T09:24:14", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "erin"}
+{"timestamp": "2025-02-12T09:24:58", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.44", "user": "erin", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T09:26:25", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.59", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T09:27:42", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "erin"}
+{"timestamp": "2025-02-12T09:28:51", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.24", "user": "bob"}
+{"timestamp": "2025-02-12T09:29:27", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.56", "user": "carol"}
+{"timestamp": "2025-02-12T09:30:54", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.26", "user": "carol"}
+{"timestamp": "2025-02-12T09:31:37", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.42", "user": "bob", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T09:33:02", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.29", "user": "alice"}
+{"timestamp": "2025-02-12T09:34:06", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.55", "user": "dave"}
+{"timestamp": "2025-02-12T09:35:04", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.44", "user": "alice", "dest": "github.com"}
+{"timestamp": "2025-02-12T09:36:29", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "dave"}
+{"timestamp": "2025-02-12T09:37:19", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.34", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T09:37:42", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.59", "user": "alice", "files_touched": 1}
+{"timestamp": "2025-02-12T09:38:42", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.59", "user": "bob"}
+{"timestamp": "2025-02-12T09:39:33", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.58", "user": "carol", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T09:40:32", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "failure", "src_ip": "10.0.0.45", "user": "erin"}
+{"timestamp": "2025-02-12T09:41:35", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.22", "user": "bob"}
+{"timestamp": "2025-02-12T09:42:45", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.47", "user": "alice"}
+{"timestamp": "2025-02-12T09:43:34", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "dave"}
+{"timestamp": "2025-02-12T09:43:54", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.31", "user": "erin"}
+{"timestamp": "2025-02-12T09:44:57", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.48", "user": "carol"}
+{"timestamp": "2025-02-12T09:45:17", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "erin"}
+{"timestamp": "2025-02-12T09:46:33", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "alice"}
+{"timestamp": "2025-02-12T09:47:21", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.50", "user": "erin"}
+{"timestamp": "2025-02-12T09:48:25", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "failure", "src_ip": "10.0.0.20", "user": "alice"}
+{"timestamp": "2025-02-12T09:49:49", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.36", "user": "erin", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T09:51:05", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.53", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T09:52:05", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.45", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T09:52:29", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.60", "user": "bob"}
+{"timestamp": "2025-02-12T09:53:50", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.31", "user": "erin"}
+{"timestamp": "2025-02-12T09:54:45", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.56", "user": "carol"}
+{"timestamp": "2025-02-12T09:56:05", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "failure", "src_ip": "10.0.0.39", "user": "erin"}
+{"timestamp": "2025-02-12T09:57:34", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.57", "user": "dave", "files_touched": 7}
+{"timestamp": "2025-02-12T09:58:49", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.29", "user": "alice"}
+{"timestamp": "2025-02-12T09:59:22", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.44", "user": "erin"}
+{"timestamp": "2025-02-12T10:00:13", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.43", "user": "bob"}
+{"timestamp": "2025-02-12T10:01:29", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.41", "user": "bob"}
+{"timestamp": "2025-02-12T10:02:28", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "alice"}
+{"timestamp": "2025-02-12T10:03:02", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.34", "user": "bob"}
+{"timestamp": "2025-02-12T10:04:17", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.46", "user": "erin", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T10:04:41", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.28", "user": "alice", "dest": "github.com"}
+{"timestamp": "2025-02-12T10:05:02", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.55", "user": "carol"}
+{"timestamp": "2025-02-12T10:06:24", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.59", "user": "erin"}
+{"timestamp": "2025-02-12T10:06:52", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "failure", "src_ip": "10.0.0.40", "user": "erin"}
+{"timestamp": "2025-02-12T10:07:28", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.54", "user": "carol"}
+{"timestamp": "2025-02-12T10:08:22", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.54", "user": "carol"}
+{"timestamp": "2025-02-12T10:09:40", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.26", "user": "carol"}
+{"timestamp": "2025-02-12T10:10:14", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.22", "user": "alice", "files_touched": 5}
+{"timestamp": "2025-02-12T10:11:09", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "alice"}
+{"timestamp": "2025-02-12T10:11:50", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.53", "user": "alice"}
+{"timestamp": "2025-02-12T10:12:44", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.30", "user": "alice", "dest": "github.com"}
+{"timestamp": "2025-02-12T10:13:56", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.47", "user": "carol"}
+{"timestamp": "2025-02-12T10:14:40", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.51", "user": "carol"}
+{"timestamp": "2025-02-12T10:15:02", "source": "firewall", "host": "ws-carol", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 23}
+{"timestamp": "2025-02-12T10:15:04", "source": "firewall", "host": "web01", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 80}
+{"timestamp": "2025-02-12T10:15:06", "source": "firewall", "host": "ws-bob", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 21}
+{"timestamp": "2025-02-12T10:15:08", "source": "firewall", "host": "ws-alice", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 3306}
+{"timestamp": "2025-02-12T10:15:10", "source": "firewall", "host": "fileserver", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 21}
+{"timestamp": "2025-02-12T10:15:12", "source": "firewall", "host": "ws-alice", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 22}
+{"timestamp": "2025-02-12T10:15:14", "source": "firewall", "host": "ws-dave", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 21}
+{"timestamp": "2025-02-12T10:15:16", "source": "firewall", "host": "fileserver", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 8080}
+{"timestamp": "2025-02-12T10:15:18", "source": "firewall", "host": "ws-carol", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 8080}
+{"timestamp": "2025-02-12T10:15:20", "source": "firewall", "host": "web01", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 3389}
+{"timestamp": "2025-02-12T10:15:22", "source": "firewall", "host": "ws-bob", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 8080}
+{"timestamp": "2025-02-12T10:15:24", "source": "firewall", "host": "ws-bob", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 22}
+{"timestamp": "2025-02-12T10:15:26", "source": "firewall", "host": "db01", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 3389}
+{"timestamp": "2025-02-12T10:15:28", "source": "firewall", "host": "ws-alice", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 443}
+{"timestamp": "2025-02-12T10:15:30", "source": "firewall", "host": "ws-bob", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 25}
+{"timestamp": "2025-02-12T10:15:32", "source": "firewall", "host": "ws-dave", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 443}
+{"timestamp": "2025-02-12T10:15:33", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.27", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T10:15:34", "source": "firewall", "host": "ws-alice", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 80}
+{"timestamp": "2025-02-12T10:15:36", "source": "firewall", "host": "web01", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 25}
+{"timestamp": "2025-02-12T10:15:38", "source": "firewall", "host": "ws-bob", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 25}
+{"timestamp": "2025-02-12T10:15:40", "source": "firewall", "host": "ws-dave", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 23}
+{"timestamp": "2025-02-12T10:15:42", "source": "firewall", "host": "ws-dave", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 21}
+{"timestamp": "2025-02-12T10:15:44", "source": "firewall", "host": "ws-bob", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 22}
+{"timestamp": "2025-02-12T10:15:46", "source": "firewall", "host": "ws-dave", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 8080}
+{"timestamp": "2025-02-12T10:15:48", "source": "firewall", "host": "db01", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 21}
+{"timestamp": "2025-02-12T10:15:50", "source": "firewall", "host": "ws-bob", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 8080}
+{"timestamp": "2025-02-12T10:15:52", "source": "firewall", "host": "ws-carol", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 3389}
+{"timestamp": "2025-02-12T10:15:54", "source": "firewall", "host": "db01", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 80}
+{"timestamp": "2025-02-12T10:15:56", "source": "firewall", "host": "web01", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 22}
+{"timestamp": "2025-02-12T10:15:58", "source": "firewall", "host": "ws-alice", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 21}
+{"timestamp": "2025-02-12T10:16:00", "source": "firewall", "host": "db01", "action": "port_probe", "outcome": "deny", "src_ip": "203.0.113.45", "user": "-", "dest_port": 21}
+{"timestamp": "2025-02-12T10:16:25", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.40", "user": "bob"}
+{"timestamp": "2025-02-12T10:17:27", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.49", "user": "dave"}
+{"timestamp": "2025-02-12T10:18:22", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.56", "user": "dave"}
+{"timestamp": "2025-02-12T10:19:01", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:02", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:03", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:04", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:05", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:06", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:07", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:08", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:09", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:10", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:11", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:12", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:13", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:14", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:15", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:16", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:17", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:18", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.23", "user": "carol", "dest": "github.com"}
+{"timestamp": "2025-02-12T10:19:18", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:19", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:20", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:21", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:22", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:23", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:24", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:25", "source": "ssh", "host": "web01", "action": "login", "outcome": "failure", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:19:27", "source": "ssh", "host": "web01", "action": "login", "outcome": "success", "src_ip": "203.0.113.45", "user": "admin"}
+{"timestamp": "2025-02-12T10:20:18", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.24", "user": "dave"}
+{"timestamp": "2025-02-12T10:20:27", "source": "edr", "host": "web01", "action": "account_create", "outcome": "success", "src_ip": "203.0.113.45", "user": "admin", "new_user": "svc_backup"}
+{"timestamp": "2025-02-12T10:20:27", "source": "edr", "host": "web01", "action": "scheduled_task_create", "outcome": "success", "src_ip": "203.0.113.45", "user": "admin", "task": "sys_update"}
+{"timestamp": "2025-02-12T10:20:56", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.39", "user": "carol"}
+{"timestamp": "2025-02-12T10:21:37", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.44", "user": "carol", "dest": "github.com"}
+{"timestamp": "2025-02-12T10:22:20", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.35", "user": "carol"}
+{"timestamp": "2025-02-12T10:22:27", "source": "edr", "host": "web01", "action": "privilege_escalation", "outcome": "success", "src_ip": "203.0.113.45", "user": "admin", "to": "root"}
+{"timestamp": "2025-02-12T10:23:21", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.58", "user": "erin"}
+{"timestamp": "2025-02-12T10:24:28", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.34", "user": "dave"}
+{"timestamp": "2025-02-12T10:25:55", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "carol"}
+{"timestamp": "2025-02-12T10:26:57", "source": "netflow", "host": "web01", "action": "internal_connection", "outcome": "success", "src_ip": "10.0.0.51", "user": "admin", "dest_host": "db01"}
+{"timestamp": "2025-02-12T10:27:07", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.28", "user": "bob", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T10:27:27", "source": "netflow", "host": "web01", "action": "internal_connection", "outcome": "success", "src_ip": "10.0.0.51", "user": "admin", "dest_host": "fileserver"}
+{"timestamp": "2025-02-12T10:27:59", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.29", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T10:29:20", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.23", "user": "dave"}
+{"timestamp": "2025-02-12T10:29:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:30:17", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "carol"}
+{"timestamp": "2025-02-12T10:30:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:31:17", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.40", "user": "alice", "dest": "github.com"}
+{"timestamp": "2025-02-12T10:31:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:31:56", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "alice"}
+{"timestamp": "2025-02-12T10:32:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:33:19", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.55", "user": "bob"}
+{"timestamp": "2025-02-12T10:33:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:34:00", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.33", "user": "bob"}
+{"timestamp": "2025-02-12T10:34:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:35:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:35:28", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.31", "user": "carol", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T10:36:02", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.27", "user": "carol"}
+{"timestamp": "2025-02-12T10:36:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:36:58", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.22", "user": "dave"}
+{"timestamp": "2025-02-12T10:37:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:38:19", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.40", "user": "dave"}
+{"timestamp": "2025-02-12T10:38:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:39:07", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.50", "user": "bob"}
+{"timestamp": "2025-02-12T10:39:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:40:21", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "erin"}
+{"timestamp": "2025-02-12T10:40:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 512}
+{"timestamp": "2025-02-12T10:41:24", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.44", "user": "dave"}
+{"timestamp": "2025-02-12T10:41:52", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.36", "user": "dave"}
+{"timestamp": "2025-02-12T10:42:27", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.51", "user": "admin", "files_touched": 4200}
+{"timestamp": "2025-02-12T10:42:27", "source": "proxy", "host": "web01", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "admin", "dest": "cdn-analytics.ru", "bytes": 90000000}
+{"timestamp": "2025-02-12T10:42:55", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "erin"}
+{"timestamp": "2025-02-12T10:44:12", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.26", "user": "dave"}
+{"timestamp": "2025-02-12T10:44:44", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.27", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T10:45:54", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.40", "user": "dave"}
+{"timestamp": "2025-02-12T10:46:50", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.25", "user": "erin"}
+{"timestamp": "2025-02-12T10:47:38", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "erin"}
+{"timestamp": "2025-02-12T10:48:10", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.32", "user": "carol", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T10:49:36", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "carol"}
+{"timestamp": "2025-02-12T10:50:47", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.29", "user": "erin", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T10:51:08", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.47", "user": "bob"}
+{"timestamp": "2025-02-12T10:52:07", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.25", "user": "alice", "files_touched": 7}
+{"timestamp": "2025-02-12T10:52:58", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.55", "user": "carol", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T10:54:00", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.55", "user": "bob"}
+{"timestamp": "2025-02-12T10:54:29", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.34", "user": "bob"}
+{"timestamp": "2025-02-12T10:55:03", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.26", "user": "erin", "files_touched": 2}
+{"timestamp": "2025-02-12T10:55:39", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.40", "user": "bob"}
+{"timestamp": "2025-02-12T10:56:24", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.46", "user": "bob", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T10:57:33", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.35", "user": "alice", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T10:58:33", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.39", "user": "carol"}
+{"timestamp": "2025-02-12T10:59:53", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.25", "user": "carol"}
+{"timestamp": "2025-02-12T11:00:21", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.48", "user": "dave"}
+{"timestamp": "2025-02-12T11:00:44", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.27", "user": "erin", "files_touched": 6}
+{"timestamp": "2025-02-12T11:01:25", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.55", "user": "dave"}
+{"timestamp": "2025-02-12T11:02:20", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.20", "user": "alice"}
+{"timestamp": "2025-02-12T11:03:20", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.41", "user": "bob"}
+{"timestamp": "2025-02-12T11:03:43", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "dave"}
+{"timestamp": "2025-02-12T11:04:35", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.29", "user": "alice"}
+{"timestamp": "2025-02-12T11:05:13", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.36", "user": "dave"}
+{"timestamp": "2025-02-12T11:06:18", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "failure", "src_ip": "10.0.0.25", "user": "alice"}
+{"timestamp": "2025-02-12T11:06:54", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.20", "user": "bob"}
+{"timestamp": "2025-02-12T11:07:18", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.30", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T11:07:59", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.37", "user": "bob"}
+{"timestamp": "2025-02-12T11:08:46", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "failure", "src_ip": "10.0.0.23", "user": "erin"}
+{"timestamp": "2025-02-12T11:09:40", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.50", "user": "carol", "dest": "github.com"}
+{"timestamp": "2025-02-12T11:11:00", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.59", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:12:00", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "failure", "src_ip": "10.0.0.36", "user": "alice"}
+{"timestamp": "2025-02-12T11:12:56", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.24", "user": "alice"}
+{"timestamp": "2025-02-12T11:14:13", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.60", "user": "carol", "files_touched": 1}
+{"timestamp": "2025-02-12T11:15:22", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.53", "user": "bob", "files_touched": 4}
+{"timestamp": "2025-02-12T11:15:46", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.35", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:16:39", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.41", "user": "carol"}
+{"timestamp": "2025-02-12T11:17:24", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.55", "user": "dave", "files_touched": 3}
+{"timestamp": "2025-02-12T11:17:54", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.26", "user": "bob"}
+{"timestamp": "2025-02-12T11:19:13", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.54", "user": "alice"}
+{"timestamp": "2025-02-12T11:20:20", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.20", "user": "erin", "files_touched": 7}
+{"timestamp": "2025-02-12T11:20:47", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.57", "user": "dave"}
+{"timestamp": "2025-02-12T11:21:35", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.40", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:23:03", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.40", "user": "carol"}
+{"timestamp": "2025-02-12T11:23:28", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.52", "user": "bob"}
+{"timestamp": "2025-02-12T11:24:06", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.48", "user": "carol", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T11:24:35", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.27", "user": "erin", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T11:25:12", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.41", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T11:25:46", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.34", "user": "erin", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:27:00", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.39", "user": "erin"}
+{"timestamp": "2025-02-12T11:27:43", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.41", "user": "bob", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T11:28:50", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.33", "user": "carol"}
+{"timestamp": "2025-02-12T11:29:53", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.40", "user": "bob", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:31:08", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.52", "user": "alice", "files_touched": 4}
+{"timestamp": "2025-02-12T11:31:54", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.37", "user": "erin"}
+{"timestamp": "2025-02-12T11:32:49", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.43", "user": "bob"}
+{"timestamp": "2025-02-12T11:33:25", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.33", "user": "dave"}
+{"timestamp": "2025-02-12T11:33:53", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.33", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:34:33", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.23", "user": "dave"}
+{"timestamp": "2025-02-12T11:34:55", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.58", "user": "erin"}
+{"timestamp": "2025-02-12T11:35:49", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.28", "user": "dave"}
+{"timestamp": "2025-02-12T11:36:43", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.31", "user": "bob"}
+{"timestamp": "2025-02-12T11:37:46", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.53", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T11:38:46", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.58", "user": "carol", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:39:53", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.36", "user": "carol"}
+{"timestamp": "2025-02-12T11:40:47", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "erin"}
+{"timestamp": "2025-02-12T11:42:09", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.59", "user": "erin", "dest": "github.com"}
+{"timestamp": "2025-02-12T11:42:56", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.29", "user": "dave"}
+{"timestamp": "2025-02-12T11:43:24", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.26", "user": "bob"}
+{"timestamp": "2025-02-12T11:44:24", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.41", "user": "erin"}
+{"timestamp": "2025-02-12T11:45:29", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.58", "user": "bob", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:45:50", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "carol"}
+{"timestamp": "2025-02-12T11:47:10", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.42", "user": "alice", "files_touched": 2}
+{"timestamp": "2025-02-12T11:47:53", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.38", "user": "carol"}
+{"timestamp": "2025-02-12T11:48:45", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.33", "user": "carol", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T11:50:13", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.39", "user": "alice"}
+{"timestamp": "2025-02-12T11:50:57", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.26", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T11:52:07", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.52", "user": "alice", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T11:53:25", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.31", "user": "alice", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T11:54:15", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.30", "user": "carol"}
+{"timestamp": "2025-02-12T11:55:32", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "carol"}
+{"timestamp": "2025-02-12T11:56:59", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.30", "user": "erin", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T11:58:01", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.50", "user": "alice"}
+{"timestamp": "2025-02-12T11:59:25", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.53", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T12:00:03", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "erin"}
+{"timestamp": "2025-02-12T12:00:25", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.24", "user": "carol"}
+{"timestamp": "2025-02-12T12:01:23", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.25", "user": "dave"}
+{"timestamp": "2025-02-12T12:02:08", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.47", "user": "alice"}
+{"timestamp": "2025-02-12T12:02:38", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.55", "user": "carol"}
+{"timestamp": "2025-02-12T12:03:24", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.60", "user": "dave"}
+{"timestamp": "2025-02-12T12:04:49", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.41", "user": "dave"}
+{"timestamp": "2025-02-12T12:05:37", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "failure", "src_ip": "10.0.0.22", "user": "alice"}
+{"timestamp": "2025-02-12T12:05:57", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.22", "user": "bob"}
+{"timestamp": "2025-02-12T12:06:41", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.20", "user": "alice", "files_touched": 5}
+{"timestamp": "2025-02-12T12:07:44", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.57", "user": "erin", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T12:08:22", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "bob"}
+{"timestamp": "2025-02-12T12:09:12", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.26", "user": "bob"}
+{"timestamp": "2025-02-12T12:10:34", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.34", "user": "alice", "files_touched": 3}
+{"timestamp": "2025-02-12T12:11:47", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.44", "user": "alice"}
+{"timestamp": "2025-02-12T12:12:31", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.40", "user": "bob", "files_touched": 1}
+{"timestamp": "2025-02-12T12:13:14", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.32", "user": "carol"}
+{"timestamp": "2025-02-12T12:14:23", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.58", "user": "bob"}
+{"timestamp": "2025-02-12T12:15:36", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.26", "user": "dave"}
+{"timestamp": "2025-02-12T12:16:31", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.55", "user": "carol", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T12:17:52", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.46", "user": "erin", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T12:18:28", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "alice"}
+{"timestamp": "2025-02-12T12:19:13", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.25", "user": "alice"}
+{"timestamp": "2025-02-12T12:20:10", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.53", "user": "bob"}
+{"timestamp": "2025-02-12T12:20:54", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "alice"}
+{"timestamp": "2025-02-12T12:22:01", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.26", "user": "alice"}
+{"timestamp": "2025-02-12T12:23:24", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "alice"}
+{"timestamp": "2025-02-12T12:24:26", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.36", "user": "erin", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T12:25:07", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.44", "user": "erin"}
+{"timestamp": "2025-02-12T12:26:23", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.36", "user": "bob", "files_touched": 3}
+{"timestamp": "2025-02-12T12:27:06", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.38", "user": "alice"}
+{"timestamp": "2025-02-12T12:28:05", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.36", "user": "bob", "files_touched": 4}
+{"timestamp": "2025-02-12T12:29:12", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.50", "user": "erin", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T12:30:02", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.57", "user": "carol"}
+{"timestamp": "2025-02-12T12:31:03", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.37", "user": "alice"}
+{"timestamp": "2025-02-12T12:31:23", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.21", "user": "erin"}
+{"timestamp": "2025-02-12T12:32:28", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "carol"}
+{"timestamp": "2025-02-12T12:33:30", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "failure", "src_ip": "10.0.0.54", "user": "erin"}
+{"timestamp": "2025-02-12T12:34:22", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.29", "user": "carol", "dest": "github.com"}
+{"timestamp": "2025-02-12T12:35:11", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.24", "user": "bob"}
+{"timestamp": "2025-02-12T12:35:45", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.55", "user": "carol"}
+{"timestamp": "2025-02-12T12:37:07", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.59", "user": "carol"}
+{"timestamp": "2025-02-12T12:38:01", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.23", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T12:39:29", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "failure", "src_ip": "10.0.0.51", "user": "dave"}
+{"timestamp": "2025-02-12T12:40:27", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.27", "user": "alice"}
+{"timestamp": "2025-02-12T12:41:35", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.28", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T12:43:04", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.22", "user": "erin"}
+{"timestamp": "2025-02-12T12:43:42", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.55", "user": "bob"}
+{"timestamp": "2025-02-12T12:45:09", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.35", "user": "bob"}
+{"timestamp": "2025-02-12T12:46:28", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.29", "user": "carol"}
+{"timestamp": "2025-02-12T12:47:36", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.33", "user": "dave"}
+{"timestamp": "2025-02-12T12:49:02", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.33", "user": "carol", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T12:49:43", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.39", "user": "erin"}
+{"timestamp": "2025-02-12T12:50:06", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.20", "user": "bob"}
+{"timestamp": "2025-02-12T12:51:04", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.35", "user": "alice"}
+{"timestamp": "2025-02-12T12:51:51", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.34", "user": "dave", "files_touched": 1}
+{"timestamp": "2025-02-12T12:52:14", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.55", "user": "dave"}
+{"timestamp": "2025-02-12T12:53:13", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.27", "user": "alice"}
+{"timestamp": "2025-02-12T12:54:22", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.44", "user": "dave", "files_touched": 6}
+{"timestamp": "2025-02-12T12:54:53", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.37", "user": "erin", "files_touched": 8}
+{"timestamp": "2025-02-12T12:55:24", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.32", "user": "bob", "files_touched": 2}
+{"timestamp": "2025-02-12T12:55:59", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.37", "user": "erin", "files_touched": 5}
+{"timestamp": "2025-02-12T12:56:51", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.50", "user": "carol"}
+{"timestamp": "2025-02-12T12:57:17", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.43", "user": "carol"}
+{"timestamp": "2025-02-12T12:58:37", "source": "proxy", "host": "ws-erin", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.31", "user": "erin", "dest": "github.com"}
+{"timestamp": "2025-02-12T12:59:10", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.47", "user": "bob"}
+{"timestamp": "2025-02-12T13:00:28", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.24", "user": "alice", "dest": "github.com"}
+{"timestamp": "2025-02-12T13:01:13", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.42", "user": "bob", "dest": "github.com"}
+{"timestamp": "2025-02-12T13:01:42", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.25", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T13:02:57", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.38", "user": "carol"}
+{"timestamp": "2025-02-12T13:03:44", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.40", "user": "dave"}
+{"timestamp": "2025-02-12T13:04:55", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.34", "user": "dave", "files_touched": 8}
+{"timestamp": "2025-02-12T13:06:04", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.54", "user": "carol"}
+{"timestamp": "2025-02-12T13:06:54", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.27", "user": "carol"}
+{"timestamp": "2025-02-12T13:08:20", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.36", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T13:09:24", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.53", "user": "carol", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T13:09:58", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "alice"}
+{"timestamp": "2025-02-12T13:10:38", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.49", "user": "alice"}
+{"timestamp": "2025-02-12T13:11:58", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.27", "user": "alice", "dest": "github.com"}
+{"timestamp": "2025-02-12T13:12:31", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.48", "user": "dave"}
+{"timestamp": "2025-02-12T13:13:33", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "erin"}
+{"timestamp": "2025-02-12T13:14:41", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.23", "user": "carol"}
+{"timestamp": "2025-02-12T13:15:12", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.32", "user": "bob"}
+{"timestamp": "2025-02-12T13:16:04", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.45", "user": "dave", "files_touched": 1}
+{"timestamp": "2025-02-12T13:16:27", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.39", "user": "bob", "files_touched": 8}
+{"timestamp": "2025-02-12T13:17:06", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "failure", "src_ip": "10.0.0.59", "user": "carol"}
+{"timestamp": "2025-02-12T13:17:38", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.51", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T13:18:56", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.59", "user": "erin"}
+{"timestamp": "2025-02-12T13:20:15", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.41", "user": "dave", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T13:21:39", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.27", "user": "carol", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T13:22:05", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.42", "user": "alice"}
+{"timestamp": "2025-02-12T13:23:11", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.22", "user": "erin"}
+{"timestamp": "2025-02-12T13:23:54", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.24", "user": "bob", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T13:24:46", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.50", "user": "alice"}
+{"timestamp": "2025-02-12T13:25:21", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.42", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T13:25:48", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.34", "user": "bob", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T13:26:49", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.56", "user": "alice"}
+{"timestamp": "2025-02-12T13:27:26", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.34", "user": "bob", "files_touched": 1}
+{"timestamp": "2025-02-12T13:28:52", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.23", "user": "erin"}
+{"timestamp": "2025-02-12T13:30:16", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.47", "user": "alice"}
+{"timestamp": "2025-02-12T13:30:46", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.48", "user": "carol"}
+{"timestamp": "2025-02-12T13:31:57", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.41", "user": "bob"}
+{"timestamp": "2025-02-12T13:32:47", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.58", "user": "carol"}
+{"timestamp": "2025-02-12T13:34:12", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.38", "user": "carol"}
+{"timestamp": "2025-02-12T13:35:12", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.46", "user": "dave"}
+{"timestamp": "2025-02-12T13:35:46", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.36", "user": "erin"}
+{"timestamp": "2025-02-12T13:37:05", "source": "proxy", "host": "ws-bob", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.52", "user": "bob", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T13:38:14", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.56", "user": "erin"}
+{"timestamp": "2025-02-12T13:39:21", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.22", "user": "erin"}
+{"timestamp": "2025-02-12T13:39:47", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.59", "user": "bob"}
+{"timestamp": "2025-02-12T13:41:17", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.28", "user": "alice"}
+{"timestamp": "2025-02-12T13:42:41", "source": "proxy", "host": "ws-carol", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.36", "user": "carol", "dest": "cdn.company.com"}
+{"timestamp": "2025-02-12T13:43:24", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.20", "user": "alice"}
+{"timestamp": "2025-02-12T13:44:17", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.38", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T13:45:30", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.55", "user": "dave"}
+{"timestamp": "2025-02-12T13:46:52", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.48", "user": "erin"}
+{"timestamp": "2025-02-12T13:47:30", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.26", "user": "carol"}
+{"timestamp": "2025-02-12T13:47:51", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.48", "user": "alice"}
+{"timestamp": "2025-02-12T13:49:10", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.42", "user": "dave", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T13:49:40", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.27", "user": "dave"}
+{"timestamp": "2025-02-12T13:50:57", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.40", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T13:51:34", "source": "fileserver", "host": "fileserver", "action": "file_access", "outcome": "success", "src_ip": "10.0.0.60", "user": "bob", "files_touched": 3}
+{"timestamp": "2025-02-12T13:52:43", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.20", "user": "erin"}
+{"timestamp": "2025-02-12T13:53:16", "source": "proxy", "host": "ws-dave", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.44", "user": "dave", "dest": "github.com"}
+{"timestamp": "2025-02-12T13:54:31", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.41", "user": "bob"}
+{"timestamp": "2025-02-12T13:55:04", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.53", "user": "dave"}
+{"timestamp": "2025-02-12T13:55:59", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.29", "user": "dave"}
+{"timestamp": "2025-02-12T13:56:19", "source": "ssh", "host": "ws-alice", "action": "login", "outcome": "success", "src_ip": "10.0.0.57", "user": "alice"}
+{"timestamp": "2025-02-12T13:57:25", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "failure", "src_ip": "10.0.0.21", "user": "erin"}
+{"timestamp": "2025-02-12T13:58:35", "source": "ssh", "host": "ws-erin", "action": "login", "outcome": "success", "src_ip": "10.0.0.24", "user": "erin"}
+{"timestamp": "2025-02-12T14:00:00", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.27", "user": "bob"}
+{"timestamp": "2025-02-12T14:01:10", "source": "ssh", "host": "ws-dave", "action": "login", "outcome": "success", "src_ip": "10.0.0.46", "user": "dave"}
+{"timestamp": "2025-02-12T14:01:54", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.24", "user": "bob"}
+{"timestamp": "2025-02-12T14:02:45", "source": "proxy", "host": "ws-alice", "action": "http_request", "outcome": "allow", "src_ip": "10.0.0.47", "user": "alice", "dest": "docs.google.com"}
+{"timestamp": "2025-02-12T14:03:13", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "failure", "src_ip": "10.0.0.60", "user": "bob"}
+{"timestamp": "2025-02-12T14:04:36", "source": "ssh", "host": "ws-bob", "action": "login", "outcome": "success", "src_ip": "10.0.0.39", "user": "bob"}
+{"timestamp": "2025-02-12T14:04:57", "source": "ssh", "host": "ws-carol", "action": "login", "outcome": "success", "src_ip": "10.0.0.25", "user": "carol"}

@@ -1,0 +1,74 @@
+[
+  {
+    "severity": "CRITICAL",
+    "title": "Successful brute-force login",
+    "mitre": "T1110 Brute Force",
+    "kill_chain": "Initial Access",
+    "entity": "203.0.113.45",
+    "evidence": "25 failures then SUCCESS on web01 (user=admin)"
+  },
+  {
+    "severity": "CRITICAL",
+    "title": "Mass file access (staging)",
+    "mitre": "T1005 Data from Local System",
+    "kill_chain": "Collection",
+    "entity": "10.0.0.51",
+    "evidence": "4200 files touched on fileserver"
+  },
+  {
+    "severity": "CRITICAL",
+    "title": "Large data exfiltration",
+    "mitre": "T1041 Exfiltration Over C2",
+    "kill_chain": "Exfiltration",
+    "entity": "10.0.0.51",
+    "evidence": "90 MB to cdn-analytics.ru"
+  },
+  {
+    "severity": "HIGH",
+    "title": "New account created post-compromise",
+    "mitre": "T1136 Create Account",
+    "kill_chain": "Persistence",
+    "entity": "203.0.113.45",
+    "evidence": "new_user=svc_backup on web01"
+  },
+  {
+    "severity": "HIGH",
+    "title": "Scheduled task created",
+    "mitre": "T1053 Scheduled Task",
+    "kill_chain": "Persistence",
+    "entity": "203.0.113.45",
+    "evidence": "task=sys_update on web01"
+  },
+  {
+    "severity": "HIGH",
+    "title": "Privilege escalation to root",
+    "mitre": "T1068 Privilege Escalation",
+    "kill_chain": "Privilege Escalation",
+    "entity": "203.0.113.45",
+    "evidence": "admin -> root on web01"
+  },
+  {
+    "severity": "HIGH",
+    "title": "Lateral movement from web01",
+    "mitre": "T1021 Remote Services",
+    "kill_chain": "Lateral Movement",
+    "entity": "10.0.0.51",
+    "evidence": "web01 -> db01 (unusual east-west)"
+  },
+  {
+    "severity": "HIGH",
+    "title": "Lateral movement from web01",
+    "mitre": "T1021 Remote Services",
+    "kill_chain": "Lateral Movement",
+    "entity": "10.0.0.51",
+    "evidence": "web01 -> fileserver (unusual east-west)"
+  },
+  {
+    "severity": "MEDIUM",
+    "title": "Port scan detected",
+    "mitre": "T1046 Network Service Discovery",
+    "kill_chain": "Reconnaissance",
+    "entity": "203.0.113.45",
+    "evidence": "25 unique host:port probes denied"
+  }
+]

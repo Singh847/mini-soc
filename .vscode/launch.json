@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug: generate_logs",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/generate_logs.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug: detect",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/detect.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug: correlate",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/correlate.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug: build_dashboard",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/build_dashboard.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

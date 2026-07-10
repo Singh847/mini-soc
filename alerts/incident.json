@@ -1,0 +1,76 @@
+{
+  "incident_id": "INC-2025-0212-001",
+  "title": "Full kill-chain intrusion via SSH brute force on web01",
+  "severity": "CRITICAL",
+  "adversary_indicators": [
+    "10.0.0.51",
+    "203.0.113.45"
+  ],
+  "stages_observed": 7,
+  "alert_count": 9,
+  "timeline": [
+    {
+      "stage": "Reconnaissance",
+      "action": "Port scan detected",
+      "mitre": "T1046 Network Service Discovery",
+      "evidence": "25 unique host:port probes denied"
+    },
+    {
+      "stage": "Initial Access",
+      "action": "Successful brute-force login",
+      "mitre": "T1110 Brute Force",
+      "evidence": "25 failures then SUCCESS on web01 (user=admin)"
+    },
+    {
+      "stage": "Persistence",
+      "action": "New account created post-compromise",
+      "mitre": "T1136 Create Account",
+      "evidence": "new_user=svc_backup on web01"
+    },
+    {
+      "stage": "Persistence",
+      "action": "Scheduled task created",
+      "mitre": "T1053 Scheduled Task",
+      "evidence": "task=sys_update on web01"
+    },
+    {
+      "stage": "Privilege Escalation",
+      "action": "Privilege escalation to root",
+      "mitre": "T1068 Privilege Escalation",
+      "evidence": "admin -> root on web01"
+    },
+    {
+      "stage": "Lateral Movement",
+      "action": "Lateral movement from web01",
+      "mitre": "T1021 Remote Services",
+      "evidence": "web01 -> db01 (unusual east-west)"
+    },
+    {
+      "stage": "Lateral Movement",
+      "action": "Lateral movement from web01",
+      "mitre": "T1021 Remote Services",
+      "evidence": "web01 -> fileserver (unusual east-west)"
+    },
+    {
+      "stage": "Collection",
+      "action": "Mass file access (staging)",
+      "mitre": "T1005 Data from Local System",
+      "evidence": "4200 files touched on fileserver"
+    },
+    {
+      "stage": "Exfiltration",
+      "action": "Large data exfiltration",
+      "mitre": "T1041 Exfiltration Over C2",
+      "evidence": "90 MB to cdn-analytics.ru"
+    }
+  ],
+  "recommended_response": [
+    "CONTAIN: network-isolate web01 (keep powered on to preserve volatile memory evidence -- do NOT pull the plug and tip off the attacker).",
+    "CONTAIN: block 203.0.113.45 at the perimeter firewall.",
+    "CONTAIN: block egress to cdn-analytics.ru at the proxy (kills C2 + exfil).",
+    "ERADICATE: disable the rogue 'svc_backup' account and remove the 'sys_update' scheduled task (the persistence footholds).",
+    "ERADICATE: force password reset for 'admin' and rotate SSH keys.",
+    "RECOVER: rebuild web01 from known-good backup -- but ONLY after the entry vector (exposed SSH + weak admin password) is closed, or they walk back in.",
+    "LESSONS LEARNED: convert these 7 detections into standing SIEM rules; enforce MFA + key-only SSH; restrict web01 east-west traffic."
+  ]
+}

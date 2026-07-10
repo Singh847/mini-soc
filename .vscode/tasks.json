@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Generate logs",
+      "type": "shell",
+      "command": "python",
+      "args": ["generate_logs.py"],
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "shared", "clear": true }
+    },
+    {
+      "label": "2. Run detections",
+      "type": "shell",
+      "command": "python",
+      "args": ["detect.py"],
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "shared" }
+    },
+    {
+      "label": "3. Correlate incident",
+      "type": "shell",
+      "command": "python",
+      "args": ["correlate.py"],
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "shared" }
+    },
+    {
+      "label": "4. Build dashboard",
+      "type": "shell",
+      "command": "python",
+      "args": ["build_dashboard.py"],
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "shared" }
+    },
+    {
+      "label": "Run full SOC pipeline",
+      "dependsOrder": "sequence",
+      "dependsOn": [
+        "1. Generate logs",
+        "2. Run detections",
+        "3. Correlate incident",
+        "4. Build dashboard"
+      ],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}
